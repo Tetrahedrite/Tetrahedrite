@@ -40,10 +40,12 @@ I started my programming journey in 2012 and have since evolved into an engineer
 
 - **CKA: Certified Kubernetes Administrator** (The Linux Foundation)
 - **CKAD: Certified Kubernetes Application Developer** (The Linux Foundation)
+- **CKS: Certified Kubernetes Security Specialist** (The Linux Foundation)
 - **MTA: Software Development Fundamentals** (Microsoft)
 
 <p align="left">
   <img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" height="140" alt="CKA Badge" />
   <img src="https://images.credly.com/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" height="140" alt="CKAD Badge" />
+  <img src="https://images.credly.com/images/9945dfcb-1cca-4529-85e6-db1be3782210/kubernetes-security-specialist-logo2.png" height="140" alt="CKS Badge" />
   <img src="https://images.credly.com/images/3ca8dd3f-ff4e-4961-b423-46ab9bcb053c/MTA_Software_Development_Fundamentals-01.png" height="140" alt="MTA Badge" />
 </p>
